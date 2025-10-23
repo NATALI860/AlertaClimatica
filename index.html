@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Alerta Climática</title>
+  <style>
+    body {
+      font-family: system-ui, Arial, sans-serif;
+      margin: 2rem;
+      line-height: 1.5;
+      background-color: #f0f8ff;
+      color: #333;
+    }
+    h1 {
+      color: #d9534f;
+      text-align: center;
+    }
+    h2 {
+      color: #0275d8;
+      margin-top: 2rem;
+    }
+    .news {
+      border: 1px solid #ccc;
+      border-radius: 0.5rem;
+      padding: 1rem;
+      margin-bottom: 1rem;
+      background-color: #fff;
+    }
+    .btn {
+      padding: 0.5rem 1rem;
+      border: 1px solid #d9534f;
+      border-radius: 0.5rem;
+      cursor: pointer;
+      background-color: #f9d6d5;
+      color: #d9534f;
+      font-weight: bold;
+      transition: background 0.3s;
+    }
+    .btn:hover {
+      background-color: #d9534f;
+      color: #fff;
+    }
+  </style>
+</head>
+<body>
+  <h1>Alerta Climática</h1>
+  <p>Mantente informado sobre el clima y sigue nuestros consejos para protegerte cada día.</p>
+
+  <h2>Noticias del Día</h2>
+  
+  <div class="news">
+    <h3>Tormenta eléctrica en la región norte</h3>
+    <p>Se esperan lluvias intensas y descargas eléctricas. Mantente en casa y evita áreas abiertas.</p>
+    <button class="btn" onclick="alert('¡Alerta! Tormenta eléctrica en tu área. Evita salir.')">Ver Alerta</button>
+  </div>
+
+  <div class="news">
+    <h3>Ola de calor extremo</h3>
+    <p>Temperaturas superiores a 40°C podrían afectar la salud. Hidratación y sombra son clave.</p>
+    <button class="btn" onclick="alert('¡Precaución! Mantente hidratado y evita exposición al sol.')">Ver Consejo</button>
+  </div>
+
+  <div class="news">
+    <h3>Vientos fuertes en la costa</h3>
+    <p>Se esperan rachas de viento superiores a 70 km/h. Asegura objetos sueltos y evita la playa.</p>
+    <button class="btn" onclick="alert('¡Advertencia! Evita la costa y lugares abiertos durante el viento.')">Ver Alerta</button>
+  </div>
+
+</body>
+</html>
